@@ -1,0 +1,53 @@
+body{
+	text-align: center;
+}
+#loginBtn{
+	background-color:#6DA2D9;
+	color: white;
+	border:none;
+	width:100px;
+	height: 50px;
+	font-size:20px;
+}
+#joinBtn{
+	background-color: #6DA2D9;
+	color: white;
+	border: none;
+	width:100px;
+	height: 50px;
+	font-size:20px;
+}
+#clock::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    margin-right: 9px;
+
+    background-image: url("https://cdn-icons-png.flaticon.com/512/6324/6324346.png");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
+#clock{
+	font-size:30px;
+	font-weight: 500;
+}
+weather {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.temp {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.desc {
+    margin-top: 6px;
+    color: #555;
+}
+#weatherIcon {
+    width: 80px;
+    height: 80px;
+}
